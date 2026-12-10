@@ -13,7 +13,7 @@ with the hosting option of your choice and make it reachable from the internet.
 
 ## Run locally
 
-Requires the .NET 8 SDK (newer SDKs can also build it):
+Requires the .NET 10 SDK (newer SDKs can also build it):
 
 ```bash
 dotnet run
